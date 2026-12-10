@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.4](https://github.com/statnett/function-s3-user-arn/compare/v2.0.3...v2.0.4) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update module k8s.io/apimachinery to v0.37.4 ([#146](https://github.com/statnett/function-s3-user-arn/issues/146)) ([844863c](https://github.com/statnett/function-s3-user-arn/commit/844863cd569285072bd4b89aea6792d5d37edccf))
+
 ## [2.0.3](https://github.com/statnett/function-s3-user-arn/compare/v2.0.2...v2.0.3) (2026-12-07)
 
 
